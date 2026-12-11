@@ -1,0 +1,30 @@
+{
+    "cases": [
+        {
+            "case_id": "CASE-2026-001",
+            "received_at": "2026-12-11T10:00:00+05:30",
+            "submitted_by": "MCA Training Lab",
+            "description": "Training demonstration case using a synthetic text file."
+        }
+    ],
+    "evidence": [
+        {
+            "evidence_id": "EVD-2026-001",
+            "case_id": "CASE-2026-001",
+            "original_filename": "sample_note.txt",
+            "file_size": 156,
+            "sha256": "f08efd19b204dd7002915b466a71f31e7a8cf09f33338b9ef55417cc4c63623c",
+            "registered_at": "2026-12-11T10:05:00+05:30"
+        }
+    ],
+    "custody_events": [
+        {
+            "event_id": "EVT-DEMO-0001",
+            "evidence_id": "EVD-2026-001",
+            "giver": "Intake Officer",
+            "receiver": "Examiner",
+            "timestamp": "2026-12-11T10:10:00+05:30",
+            "purpose": "Initial training handover"
+        }
+    ]
+}

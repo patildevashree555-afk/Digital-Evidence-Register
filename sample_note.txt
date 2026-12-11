@@ -1,0 +1,3 @@
+TRAINING SAMPLE ONLY
+This text file is synthetic sample evidence for the MCA Case Study 03 demonstration.
+It contains no real personal or case information.
